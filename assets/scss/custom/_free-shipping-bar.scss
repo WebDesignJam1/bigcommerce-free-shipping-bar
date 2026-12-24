@@ -1,0 +1,40 @@
+.freeShippingBar {
+    padding: 10px 20px 12px;
+    background: stencilColor("color-greyLightest");
+    text-align: center;
+
+    &[hidden] {
+        display: none;
+    }
+}
+
+.freeShippingBar-text {
+    margin: 0 0 8px;
+    font-size: 14px;
+}
+
+.freeShippingBar-progress {
+    display: block;
+    width: 100%;
+    max-width: 360px;
+    height: 6px;
+    margin: 0 auto;
+    border: 0;
+    border-radius: 999px;
+    overflow: hidden;
+    background: stencilColor("color-greyLight");
+    appearance: none;
+
+    &::-webkit-progress-bar {
+        background: stencilColor("color-greyLight");
+    }
+
+    &::-webkit-progress-value {
+        background: stencilColor("color-primary");
+        transition: width 0.3s ease;
+    }
+
+    &::-moz-progress-bar {
+        background: stencilColor("color-primary");
+    }
+}
