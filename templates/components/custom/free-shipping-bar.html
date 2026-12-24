@@ -1,0 +1,12 @@
+{{#if theme_settings.free_shipping_bar_show}}
+<div class="freeShippingBar"
+     data-free-shipping-bar
+     data-goal="{{theme_settings.free_shipping_bar_goal}}"
+     data-money="{{json settings.money}}"
+     data-progress-text="{{theme_settings.free_shipping_bar_text}}"
+     data-done-text="{{theme_settings.free_shipping_bar_done_text}}"
+     hidden>
+    <p class="freeShippingBar-text" role="status" data-text></p>
+    <progress class="freeShippingBar-progress" max="100" value="0" aria-label="{{theme_settings.free_shipping_bar_done_text}}"></progress>
+</div>
+{{/if}}
